@@ -1,16 +1,13 @@
-# file_manager_ui
+# Flutter + Google Antigravity = Next-Level UI
 
-A new Flutter project.
+Built a File Manager UI concept using Flutter and Google Antigravity—and the speed of iteration was incredible.
 
-## Getting Started
+📂 Drag & drop folders
+✨ Smooth animations with flutter_animate
+🖱️ Desktop-like multi-selection on mobile
 
-This project is a starting point for a Flutter application.
+## Screenshot
 
-A few resources to get you started if this is your first Flutter project:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+https://github.com/user-attachments/assets/4e7a01e4-de40-460d-8d33-a8c148468a52
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
